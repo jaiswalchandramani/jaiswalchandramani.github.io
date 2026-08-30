@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Chandramani Jaiswal — Customer Service Associate | International Customer Support">
+<title>Chandramani Jaiswal | Customer Service Associate</title>
+<style>
+:root{
+  --bg:#f8f9fc; --card:#fff; --text:#172033; --muted:#667085;
+  --primary:#173b7a; --accent:#2f66c9; --line:#e5e9f2; --soft:#eef4ff;
+  --shadow:0 16px 45px rgba(23,59,122,.10); --radius:22px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+a{text-decoration:none;color:inherit}
+.container{width:min(1120px,92%);margin:auto}
+.hero{min-height:100vh;display:flex;align-items:center;padding:70px 0 110px;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:-20% 55% 25% -20%;background:linear-gradient(135deg,#102f65,#2f66c9);border-radius:0 0 65% 0;z-index:0}
+.hero-grid{display:grid;grid-template-columns:280px 1fr;gap:58px;align-items:center;position:relative;z-index:1}
+.photo-wrap{display:flex;justify-content:center}
+.photo{width:250px;height:250px;border-radius:34% 66% 62% 38% / 39% 37% 63% 61%;object-fit:cover;border:9px solid #fff;box-shadow:var(--shadow);background:#dfe7f5}
+.photo-note{font-size:12px;color:var(--muted);text-align:center;margin-top:10px}
+.kicker{font-weight:800;letter-spacing:.12em;color:var(--accent);font-size:.84rem;text-transform:uppercase}
+h1{font-size:clamp(2.5rem,6vw,5rem);line-height:1.02;margin:8px 0;color:#102c5d;letter-spacing:-.045em}
+.role{font-size:clamp(1.15rem,2.5vw,1.65rem);font-weight:750;color:var(--accent);margin-bottom:12px}
+.tagline{font-size:1.08rem;color:var(--muted);max-width:720px}
+.hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 19px;border-radius:13px;font-weight:750;border:1px solid var(--primary);transition:.2s}
+.btn-primary{background:var(--primary);color:#fff}
+.btn-secondary{background:#fff;color:var(--primary)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(23,59,122,.16)}
+.contact-mini{display:flex;gap:18px;flex-wrap:wrap;margin-top:22px;color:var(--muted);font-size:.93rem}
+.contact-mini a:hover{color:var(--accent)}
+section{padding:82px 0}
+.section-head{margin-bottom:32px}
+.section-label{font-size:.78rem;font-weight:850;letter-spacing:.13em;color:var(--accent);text-transform:uppercase}
+h2{font-size:clamp(1.8rem,4vw,2.7rem);color:#102c5d;line-height:1.1;margin-top:5px}
+.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:28px;box-shadow:0 8px 30px rgba(23,59,122,.05)}
+.card h3{font-size:1.1rem;color:var(--primary);margin-bottom:9px}
+.card p{color:var(--muted)}
+.skills{display:flex;flex-wrap:wrap;gap:10px}
+.skill{padding:9px 13px;background:var(--soft);border:1px solid #dce8ff;color:var(--primary);border-radius:999px;font-weight:700;font-size:.9rem}
+.timeline{border-left:3px solid #d7e4fb;padding-left:25px}
+.item{position:relative;margin-bottom:28px}
+.item:before{content:"";position:absolute;left:-34px;top:7px;width:13px;height:13px;border-radius:50%;background:var(--accent);border:4px solid var(--bg)}
+.meta{color:var(--accent);font-weight:750;font-size:.9rem}
+ul{padding-left:20px;color:var(--muted);margin-top:8px}
+.project-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.project-card{display:flex;flex-direction:column;min-height:260px}
+.project-card .tag{font-size:.75rem;font-weight:800;color:var(--accent);text-transform:uppercase;letter-spacing:.08em}
+.project-card .project-skills{margin-top:auto;color:var(--primary);font-size:.86rem;font-weight:700}
+.edu{display:grid;grid-template-columns:1.4fr .6fr;gap:24px}
+.stat{background:var(--primary);color:#fff;border-radius:var(--radius);padding:26px}
+.stat strong{display:block;font-size:2rem}
+.stat span{opacity:.85}
+.strengths{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.strength{padding:22px;background:#fff;border:1px solid var(--line);border-radius:18px}
+.strength strong{color:var(--primary);display:block;margin-bottom:5px}
+.cta{background:linear-gradient(135deg,#102f65,#2f66c9);color:#fff;border-radius:32px;padding:48px}
+.cta h2{color:#fff}.cta p{color:#dce7fb;margin:10px 0 24px}
+.cta .btn-secondary{border-color:#fff}
+footer{padding:35px 0 110px;color:var(--muted);text-align:center;font-size:.9rem}
+.mobile-nav{display:none}
+@media(max-width:850px){
+ .hero{min-height:auto;padding:65px 0 90px}
+ .hero:before{inset:-25% 35% 45% -45%;border-radius:0 0 55% 0}
+ .hero-grid{grid-template-columns:1fr;gap:28px;text-align:center}
+ .photo{width:205px;height:205px}
+ .tagline{margin:auto}
+ .hero-actions,.contact-mini{justify-content:center}
+ .grid-2,.edu{grid-template-columns:1fr}
+ .project-grid{grid-template-columns:1fr}
+ .strengths{grid-template-columns:1fr 1fr}
+ section{padding:62px 0}
+ .mobile-nav{position:fixed;display:grid;grid-template-columns:repeat(4,1fr);bottom:12px;left:3%;right:3%;z-index:20;background:rgba(255,255,255,.95);backdrop-filter:blur(15px);border:1px solid var(--line);box-shadow:0 12px 35px rgba(0,0,0,.12);border-radius:22px;padding:10px 7px}
+ .mobile-nav a{text-align:center;font-size:.75rem;font-weight:750;color:var(--muted);padding:5px}
+ .mobile-nav a:hover{color:var(--accent)}
+}
+@media(max-width:500px){
+ h1{font-size:2.65rem}.role{font-size:1.2rem}.tagline{font-size:.98rem}
+ .strengths{grid-template-columns:1fr}.card{padding:22px}.cta{padding:30px 23px}
+}
+</style>
+</head>
+<body>
+
+<header class="hero" id="home">
+  <div class="container hero-grid">
+    <div class="photo-wrap">
+      <!-- Replace profile.jpg with your professional headshot -->
+      <div>
+        <img class="photo" src="profile.jpg" alt="Chandramani Jaiswal professional photo">
+        <div class="photo-note">Professional profile</div>
+      </div>
+    </div>
+    <div>
+      <div class="kicker">International Customer Support</div>
+      <h1>Chandramani Jaiswal</h1>
+      <div class="role">Customer Service Associate</div>
+      <p class="tagline">International Customer Support · Voice & Non-Voice · Customer Experience</p>
+      <p class="tagline" style="margin-top:12px">BCA graduate with strong English communication, active listening, problem-solving and digital skills, seeking to build a career in international customer support.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="https://www.linkedin.com/in/chandramani-jaiswal-02a354271" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a class="btn btn-secondary" href="resume.pdf" target="_blank">Download Resume</a>
+        <a class="btn btn-secondary" href="mailto:jaiswalchandramani4@gmail.com">Email Me</a>
+      </div>
+      <div class="contact-mini">
+        <a href="tel:+9194158653536">+91 94158653536</a>
+        <span>New Delhi, India</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+<section id="about">
+ <div class="container">
+  <div class="section-head"><div class="section-label">01 · Profile</div><h2>Professional Summary</h2></div>
+  <div class="grid-2">
+   <div class="card"><p>Customer-focused BCA graduate with strong English communication, patience, empathy and a structured approach to solving problems. Comfortable understanding requirements, communicating clearly and working with digital tools. Interested in international voice, chat, email and blended customer-support environments.</p></div>
+   <div class="card"><h3>Languages</h3><p><strong>English</strong> — Professional proficiency</p><p><strong>Hindi</strong> — Native / Fluent</p><br><h3>Location</h3><p>New Delhi, India</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="skills">
+ <div class="container">
+  <div class="section-head"><div class="section-label">02 · Capabilities</div><h2>Core Competencies</h2></div>
+  <div class="card">
+   <div class="skills">
+    <span class="skill">Customer Service</span><span class="skill">International Support</span><span class="skill">Verbal Communication</span><span class="skill">Written Communication</span><span class="skill">Active Listening</span><span class="skill">Empathy</span><span class="skill">Complaint Handling</span><span class="skill">Conflict Resolution</span><span class="skill">Query Resolution</span><span class="skill">Problem Solving</span><span class="skill">Professional Email</span><span class="skill">Time Management</span><span class="skill">Adaptability</span><span class="skill">Team Collaboration</span><span class="skill">Attention to Detail</span><span class="skill">Data Accuracy</span>
+   </div>
+  </div>
+  <div style="height:20px"></div>
+  <div class="card"><h3>Technical & Digital Skills</h3><div class="skills"><span class="skill">MS Excel</span><span class="skill">MS Word</span><span class="skill">PowerPoint</span><span class="skill">Power BI</span><span class="skill">SQL</span><span class="skill">Graphic Design</span><span class="skill">Digital Productivity Tools</span></div></div>
+ </div>
+</section>
+
+<section id="experience">
+ <div class="container">
+  <div class="section-head"><div class="section-label">03 · Experience</div><h2>Professional Experience</h2></div>
+  <div class="card timeline">
+   <div class="item">
+    <h3>Freelance Digital Services</h3><div class="meta">Independent Freelancer · 1 Year</div>
+    <ul>
+      <li>Provided client-requested Excel data work, reports, presentations and graphic materials.</li>
+      <li>Communicated with clients to understand requirements, clarify expectations and confirm revisions.</li>
+      <li>Delivered work within agreed timelines while maintaining accuracy and attention to detail.</li>
+      <li>Handled feedback and revisions professionally, building reliable client relationships.</li>
+      <li>Developed practical skills in communication, organization, client handling and problem solving.</li>
+    </ul>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="projects">
+ <div class="container">
+  <div class="section-head"><div class="section-label">04 · Portfolio</div><h2>Key Projects</h2></div>
+  <div class="project-grid">
+   <article class="card project-card"><div class="tag">Customer Support</div><h3>Customer Support Ticket Management System</h3><p>A portfolio project concept for categorizing customer queries, tracking tickets, prioritizing issues, managing status updates and recording escalations through resolution.</p><div class="project-skills">Skills: Data organization · Problem solving · Workflow thinking</div></article>
+   <article class="card project-card"><div class="tag">Analytics</div><h3>Customer Feedback & Service Quality Dashboard</h3><p>Excel/Power BI portfolio dashboard concept covering CSAT, response time, resolution rate, complaint categories and service trends.</p><div class="project-skills">Skills: Excel · Power BI · Data visualization</div></article>
+   <article class="card project-card"><div class="tag">Knowledge Base</div><h3>Customer Service FAQ & Knowledge Base</h3><p>A structured support-content prototype covering common customer issues, solutions, escalation paths and self-help guidance.</p><div class="project-skills">Skills: Communication · Documentation · Organization</div></article>
+  </div>
+ </div>
+</section>
+
+<section id="education">
+ <div class="container">
+  <div class="section-head"><div class="section-label">05 · Education</div><h2>Education & Certification</h2></div>
+  <div class="edu">
+   <div class="card">
+    <h3>BCA — Bachelor of Computer Applications</h3>
+    <p>Rajarshi School of Management and Technology</p>
+    <p>Mahatma Gandhi Kashi Vidyapeeth</p>
+    <p class="meta" style="margin-top:10px">CGPA: 8.0 · 2023–2026</p>
+    <hr style="border:0;border-top:1px solid var(--line);margin:22px 0">
+    <h3>Class 12 — CBSE</h3><p>Score: 87%</p>
+   </div>
+   <div class="stat"><strong>1</strong><span>Professional certification</span><br><br><strong>8.0</strong><span>BCA CGPA</span><br><br><strong>87%</strong><span>Class 12</span></div>
+  </div>
+  <div style="height:20px"></div>
+  <div class="card"><h3>Certification</h3><p><strong>Infosys Soft Skills Certification</strong></p></div>
+ </div>
+</section>
+
+<section id="strengths">
+ <div class="container">
+  <div class="section-head"><div class="section-label">06 · Value</div><h2>Professional Strengths</h2></div>
+  <div class="strengths">
+   <div class="strength"><strong>Strong Communication</strong><span>Clear, professional and customer-friendly communication.</span></div>
+   <div class="strength"><strong>Customer-First Mindset</strong><span>Focused on understanding needs and creating positive interactions.</span></div>
+   <div class="strength"><strong>Quick Learner</strong><span>Comfortable adapting to new processes, tools and workflows.</span></div>
+   <div class="strength"><strong>Problem Solving</strong><span>Structured approach to understanding issues and finding practical solutions.</span></div>
+   <div class="strength"><strong>Technology Proficient</strong><span>Comfortable with common productivity and data tools.</span></div>
+   <div class="strength"><strong>Reliable & Detail-Oriented</strong><span>Careful with information, deadlines, revisions and data accuracy.</span></div>
+  </div>
+ </div>
+</section>
+
+<section id="contact">
+ <div class="container">
+  <div class="cta">
+   <div class="section-label" style="color:#bcd3ff">07 · Contact</div>
+   <h2>Let's Connect</h2>
+   <p>Open to international customer service, customer support and customer experience opportunities.</p>
+   <div class="hero-actions">
+    <a class="btn btn-secondary" href="mailto:jaiswalchandramani4@gmail.com">Email Me</a>
+    <a class="btn btn-secondary" href="tel:+9194158653536">Call Me</a>
+    <a class="btn btn-secondary" href="https://www.linkedin.com/in/chandramani-jaiswal-02a354271" target="_blank" rel="noopener">LinkedIn ↗</a>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="container">© 2026 Chandramani Jaiswal · Customer Service Associate · New Delhi, India</div>
+</footer>
+
+<nav class="mobile-nav" aria-label="Mobile navigation">
+ <a href="#home">Home</a><a href="#experience">Work</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+</nav>
+</body>
+</html>
